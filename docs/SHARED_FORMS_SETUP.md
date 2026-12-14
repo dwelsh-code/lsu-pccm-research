@@ -3,7 +3,7 @@
 ## Implemented
 
 - Research conference dates: second and fourth Mondays at noon America/Chicago, twelve upcoming sessions, calendar downloads with daylight-saving offsets.
-- One presenter per session; one upcoming booking per LSU Health email; server-side domain validation; explicit public-display consent for names/topics; private email storage; cancellation by a private management token.
+- Two first-year fellows may share a session; every other presenter takes the whole session; one upcoming booking per LSU Health email; server-side domain validation; explicit public-display consent for names/topics; private email storage; cancellation by a private management token.
 - Lowenstein PCCM Micro-Grants application for LSU Health New Orleans medical students, residents, and fellows: name, LSU email, training level, project description, funding need, and requested USD budget. No attachments or CV.
 - Applications are stored privately before notification is attempted. The reviewer address is read exclusively from a server environment variable and is absent from all published files.
 - Recipients section reads approved award records from `data/microgrant-recipients.json`. It is empty because the owner has not supplied recipient data. Record shape: `{name, level, project, summary, year}`. Do not publish applicant data as awards.
