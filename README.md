@@ -10,7 +10,7 @@ Use the main branch of this repository and the existing Vercel research-site dep
 
 ## Prepared Update
 
-The November 9 update includes task-based links, project-start guidance, direct Kuali access, improved search, 46 datasets across 18 topics, Project Examples scaffolding and six development worksheets, and eight secondary LSU Health intramural funding mechanisms. Original database records and the Word download are preserved. Homepage conference wording is 2nd & 4th Wednesdays @ noon; calendar behavior remains noon America/Chicago.
+The November 9 update includes task-based links, project-start guidance, direct Kuali access, improved search, 46 datasets across 18 topics, Project Examples scaffolding and six development worksheets, and eight secondary LSU Health intramural funding mechanisms. Original database records and the Word download are preserved. Homepage conference wording is 2nd & 4th Mondays @ noon; calendar behavior remains noon America/Chicago.
 
 Lowenstein PCCM Micro-Grants remains primary. Other intramural funding is in a collapsed section below its form and recipients. Recurring funding schedules do not prove an active call. No real completed-project examples or approved award records have been supplied.
 

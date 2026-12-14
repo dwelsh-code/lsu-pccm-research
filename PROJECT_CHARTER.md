@@ -6,7 +6,7 @@ Provide a readable, low-friction research hub for LSU Health New Orleans PCCM fa
 
 Preserve the original 40 dataset records and unchanged Word directory. The prepared online directory adds six verified resources for 46 datasets in 18 topics. External registries are not LSU-owned databases; access remains controlled by their providers.
 
-Conference scheduling remains the second and fourth Wednesdays at noon America/Chicago, with private emails, explicit display consent, booking-conflict rules and token cancellation. Homepage display wording is 2nd & 4th Wednesdays @ noon. Do not invent presenters, location or holiday exceptions.
+Conference scheduling remains the second and fourth Mondays at noon America/Chicago, with private emails, explicit display consent, booking-conflict rules and token cancellation. Homepage display wording is 2nd & 4th Mondays @ noon. Do not invent presenters, location or holiday exceptions.
 
 Lowenstein PCCM Micro-Grants remains the primary funding option. Keep the short application, private-save-first workflow and working native HTML email handoff. Do not add application burden, grant policy or awards without approval. Keep other LSU Health intramural programs subordinate in a collapsed section below the form/recipients. The new deadline table excludes national grants and conferences, labels historical calls and does not imply unverified current availability.
 

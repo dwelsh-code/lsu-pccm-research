@@ -1663,14 +1663,14 @@ window.HUB_DATA = {
       "title": "Pulmonary and Critical Care Research Conference",
       "section": "Pulmonary and Critical Care",
       "type": "Research conference",
-      "day": "WED",
+      "day": "MON",
       "time": "12:00 PM",
-      "frequency": "2nd & 4th Wednesdays",
+      "frequency": "2nd & 4th Mondays",
       "location": "Location to be confirmed",
       "note": "Schedule supplied by faculty. Session topics and speakers will be added from the section schedule.",
       "url": "https://www.medschool.lsuhsc.edu/DOM/Sections/Pulmonary-CC/fellow-conferences.aspx",
       "checked": "2026-11-08",
-      "sourceLabel": "Faculty-provided recurrence · November 8, 2026"
+      "sourceLabel": "Faculty-provided recurrence · December 13, 2026"
     },
     {
       "id": "medicine-grand-rounds",
