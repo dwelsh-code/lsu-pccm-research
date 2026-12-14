@@ -3,7 +3,7 @@
 const zone='America/Chicago';
 // Second and fourth Mondays. Skipped dates have no conference; fixed sessions are shown but cannot be booked.
 const skipped=['2026-12-28','2027-02-08'];
-const fixed={'2026-12-14':{topic:'BE/NTM Cohort Studies',detail:'Jensen / MacRae'},'2027-01-11':{topic:'Special Lecture',detail:'Reserved'}};
+const fixed={'2026-12-14':{topic:'BE/NTM Cohort Studies',detail:'Jensen / MacRae'}};
 function centralToday(now=new Date()){return new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).format(now);}
 function dates(now=new Date(),count=12){const today=centralToday(now),[year,month]=today.split('-').map(Number),out=[];for(let offset=0;out.length<count&&offset<18;offset++){const first=new Date(Date.UTC(year,month-1+offset,1));const firstMon=1+(1-first.getUTCDay()+7)%7;for(const d of [firstMon+7,firstMon+21]){const iso=new Date(Date.UTC(first.getUTCFullYear(),first.getUTCMonth(),d)).toISOString().slice(0,10);if(iso>=today&&!skipped.includes(iso))out.push(iso);}}return out.slice(0,count);}
 function bookable(now=new Date()){return dates(now).filter(date=>!fixed[date]);}
